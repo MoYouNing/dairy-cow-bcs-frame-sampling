@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+cache/
+new-run/
+input-check/
+.DS_Store
+Thumbs.db
